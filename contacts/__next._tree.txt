@@ -1,0 +1,5 @@
+:HL["/bulk-business-ai/_next/static/chunks/0u4m6f5vv_p_s.css","style"]
+:HC["/",""]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"contacts","h":96,"c":"$Q2"}]]
+0:{"b":"zu14lK-FgnYBl7TA2sJWr","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
